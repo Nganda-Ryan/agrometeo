@@ -1,0 +1,35 @@
+<template>
+  <div class="slds-card">
+    <fieldset class="slds-form-element">
+      <div class="slds-form-element__control container">
+        <div class="slds-grid slds-grid_vertical-align-start">
+
+          <div class="slds-col  slds-size_4-of-12 gat" style="padding-right: -20px;">
+            <span class="lbl">Catégorie : </span>
+            <span class="slds-radio">
+              <input type="radio" id="radio-61" value="radio-61" name="default" checked="" onclick={handleRadioChange}/>
+              <label class="slds-radio__label" for="radio-61">
+                <span class="slds-radio_faux"></span>
+                <span class="slds-form-element__label">True </span>
+              </label>
+            </span>
+            <span class="slds-radio">
+              <input type="radio" id="radio-62" value="radio-62" name="default" onclick={handleRadioChange}/>
+              <label class="slds-radio__label" for="radio-62">
+                <span class="slds-radio_faux"></span>
+                <span class="slds-form-element__label">false</span>
+              </label>
+            </span>
+
+          </div>
+          
+          <div class="slds-col  slds-size_8-of-12 searchbar">
+            <input type="text" id="search" placeholder="Search bar" class="slds-input" onkeyup ={handleSearch}/>
+          </div>
+      
+        </div>
+      </div>
+    </fieldset>
+  </div>   
+
+</template>

@@ -1,0 +1,57 @@
+.container {
+    height: 180px;
+    width: 510px;
+    background-color: rgb(47, 89, 113);
+    border-radius: 5px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.inner_container {
+
+    display: grid;
+    grid-template-columns: 33% 34% 33%;
+    grid-template-rows: 50px 88px;
+    row-gap: 5px;
+    justify-items: center;
+    grid-template-areas: 
+    "header header header"
+    "icon deegre detail";
+
+
+    height: 165px;
+    width: 460px;
+    background-color: rgb(21, 56, 76);
+    position: relative;
+    border: 4px solid rgb(100, 133, 154);
+    border-radius: 12px;
+}
+
+.header{
+    grid-area: header;
+    font-family: Verdana, Helvetica, Tahoma;
+    font-size: 20px;
+    color: rgb(228, 247, 247);
+}
+
+.icon{
+    grid-area: icon;
+    color: rgb(228, 247, 247);
+}
+
+.deegre{
+    grid-area: deegre;
+    font-family: Verdana, Helvetica, Tahoma;
+    font-size: 35px;
+    color: rgb(228, 247, 247);
+}
+
+.detail{
+    grid-area: detail;
+    font-family: Helvetica, Tahoma;
+    font-size: 13px;
+    color: rgb(228, 247, 247);
+}

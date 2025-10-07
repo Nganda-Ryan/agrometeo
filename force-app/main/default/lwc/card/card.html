@@ -1,0 +1,36 @@
+<template>
+    <div class ="container">
+        <div class="inner_container">
+            <template if:true={cityData}>
+                <header class="header">{cityData.Name}</header>
+
+                <div class="icon"><img src={cityData.NL_Weather_Icon__c} alt="Weather icon"></div>
+                <div class="deegre">{cityData.NL_Temperature__c}°c</div>
+
+                <div class="detail">
+                    <div>Time : {cityData.NL_Observation_Time__c}</div>
+                    <div>Wind : {cityData.NL_Wind_Speed__c} kmph</div>
+                    <div>Precip : {cityData.NL_Precipitation__c} mm</div>
+                    <div>Pressure : {cityData.NL_Pressure__c} mb</div>
+                </div>
+            </template>
+
+            <template if:false={cityData}>
+                <header class="header">{select_lbl}</header>
+
+                <div class="icon"></div>
+                <div class="deegre"></div>
+    
+                <div class="detail">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+            </template>
+            
+
+
+        </div>
+    </div>
+</template>

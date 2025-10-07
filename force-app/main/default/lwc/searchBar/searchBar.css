@@ -1,0 +1,32 @@
+.slds-form-element__control .slds-radio{
+    display: inline;
+}
+
+.slds-form-element__control .slds-input{
+    border-radius: 25px;
+}
+
+.slds-form-element__control .slds-input{
+    border-radius: 25px;
+}
+.container{
+    padding: 0% 12% 0% 0%;
+}
+
+.gat{
+    margin-top: 5px;
+}
+fieldset{
+    padding: 5px 5px 5px 5px;
+    background-color: rgb(240, 240, 240);
+}
+
+.lbl{
+    padding-left: 10%;
+    margin-right: 5%;
+}
+
+.zaza{
+    border-radius: var(--slds-c-badge-radius-border, 15rem);
+    background-color: aqua;
+}

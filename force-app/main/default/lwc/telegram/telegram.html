@@ -1,0 +1,31 @@
+<template>
+    <lightning-card>
+        <h3 slot="title">
+            <lightning-icon icon-name="utility:connected_apps" size="small"></lightning-icon> Send message
+        </h3>
+
+        <br>
+
+        <div class="slds-p-horizontal_small">
+            <div class="slds-form-element">
+                <div class="slds-form-element__control">
+                    <input type="text" id="horizontal-input-id-01" placeholder="Placeholder text…" class="slds-input" onchange={handleInputChange} />
+                </div>
+            </div>
+
+            <br>
+
+            <div class="slds-form-element">
+                <div class="slds-form-element__control">
+                    <textarea id="horizontal-input-id-02" placeholder="Placeholder text…" class="slds-textarea" onchange={handleAreaChange}></textarea>
+                </div>
+            </div>
+        </div>
+
+        <br>
+        
+        <div class="button-container">
+            <lightning-button variant="brand" label="Brand" title="Primary action" onclick={handleClick} class="slds-m-left_x-small"></lightning-button>
+        </div>
+    </lightning-card>
+</template>

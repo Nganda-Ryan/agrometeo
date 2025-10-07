@@ -1,0 +1,23 @@
+<template>
+    <lightning-card>
+        <h3 slot="title">
+            <lightning-icon icon-name="utility:connected_apps" size="small"></lightning-icon>
+            {filter_title}
+        </h3>
+        <hr>
+        <p class="slds-p-horizontal_small">
+            <!-- <c-combobox></c-combobox> -->
+            <c-country oncountrysearch = {handleCountrySearch}></c-country>
+            <c-region onregionsearch = {handleRegionSearch} country-id = {selectedCountryId} ></c-region>
+            <c-city  oncitysearch = {handleCitySearch} region-id = {selectedRegionId}></c-city>
+        </p>
+        <p slot="footer">
+            <lightning-button variant="brand" label={search_btn} title="Primary action" onclick={handleClick} class="slds-m-left_x-small" disabled={btn_status}></lightning-button>
+            <template if:true={run}>
+                <lightning-spinner alternative-text="Loading"></lightning-spinner>
+            </template>
+            <template if:false={run}>
+            </template>
+        </p>
+    </lightning-card>
+</template>

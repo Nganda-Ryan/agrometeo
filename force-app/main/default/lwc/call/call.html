@@ -1,0 +1,51 @@
+<template>
+    <lightning-card>
+        <header>
+            <h2>Comment pourvons nous vous contacter ?</h2>
+            <h3>Ces informations sont importantes pour le suivi de votre dossier</h3>
+        </header>
+
+        <lightning-input
+            type="email"
+            label="Email"
+            minlength="5"
+            class="test"
+            onchange={handleFilesChange}
+            message-when-too-short="Your email address must be more 5 characters."
+        >
+        </lightning-input>
+
+        <div class={normal_input}>
+            <div class="slds-form-element__control slds-input-has-icon slds-input-has-icon_left">
+                <svg class="slds-icon slds-input__icon slds-input__icon_left slds-icon-text-default" aria-hidden="true">
+                    <use xlink:href={email_icon}></use>
+                </svg>
+                <input type="text" id="mail" placeholder="Adresse mail" class="slds-input field mail" onfocusout = {handleFocusOut}/>
+            </div>
+
+            <div class="hide-error">Saisissez votre adresse email</div>
+        </div>
+
+        <div class={normal_input}>
+            <div class="slds-form-element__control slds-input-has-icon slds-input-has-icon_left">
+                <svg class="slds-icon slds-input__icon slds-input__icon_left slds-icon-text-default" aria-hidden="true">
+                    <use xlink:href={phone_icon}></use>
+                </svg>
+                <input type="text" id="phone" placeholder="Telephone portable" class="slds-input field phone" onfocusout = {handleFocusOut}/>
+            </div>
+
+            <div class="hide-error">Attention, merci de bien vouloir saisir au moins un numero de telephone</div>
+        </div>
+        
+        <div class={normal_input}>
+            <div class="slds-form-element__control slds-input-has-icon slds-input-has-icon_left">
+                <svg class="slds-icon slds-input__icon slds-input__icon_left slds-icon-text-default" aria-hidden="true">
+                    <use xlink:href={fixe_icon}></use>
+                </svg>
+                <input type="text" id="fixe" placeholder="Telephone fixe" class="slds-input field fixe" onfocusout = {handleFocusOut}/>
+            </div>
+        </div>
+
+        <div class="button-container"><button class="slds-button slds-button_destructive button" onclick={handleClick}>Je confirme mes informations</button></div>
+    </lightning-card>
+</template>

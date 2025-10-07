@@ -1,0 +1,40 @@
+<template>
+    Value : {value}
+    <div class="slds-form-element">
+        <label class="slds-form-element__label" for="combobox-id-1" id="combobox-label-id-48">Relate To</label>
+        <div class="slds-form-element__control">
+            <div class="slds-combobox_container">
+                <div class="slds-combobox slds-dropdown-trigger slds-dropdown-trigger_click input_wrapper">
+                    <!-- This is my input -->
+                    <div class="slds-combobox__form-element slds-input-has-icon slds-input-has-icon_right" role="none">
+                        <input type="text" class="slds-input slds-combobox__input cinput_element" id="combobox-id-1" aria-autocomplete="list" aria-controls="listbox-id-1" aria-expanded="false" aria-haspopup="listbox" auto-complete="off" role="combobox" placeholder="Search..." onclick={handleClick} onfocusout={handleFocusOut} />
+                        <span class="slds-icon_container slds-icon-utility-search slds-input__icon slds-input__icon_right">
+                            <svg class="slds-icon slds-icon slds-icon_x-small slds-icon-text-default" aria-hidden="true">
+                                <use xlink:href={down_icon}></use>
+                            </svg>
+                        </span>
+                    </div>
+                    <!-- List -->
+                    <div id="listbox-id-1" class="slds-dropdown slds-dropdown_length-with-icon-7 slds-dropdown_fluid" role="listbox">
+                        <ul class="slds-listbox slds-listbox_vertical" role="presentation">
+                            <template if:true={sample_data}>
+                                <template for:each={sample_data} for:item="item">
+                                    <li key={item.id} role="presentation" data-class="Item" class="slds-listbox__item">
+                                        <div class="slds-media slds-listbox__option slds-listbox__option_plain slds-media_small" role="option" onclick={handleValueClick}>
+                                            <span class="slds-media__figure slds-listbox__option-icon"></span>
+                                            <span class="slds-media__body">
+                                                <span class="slds-truncate" title={item.label}>{item.label}</span>
+                                            </span>
+                                        </div>
+                                    </li>
+                                </template>
+                            </template>
+                            
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</template>
